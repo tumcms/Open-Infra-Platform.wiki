@@ -59,7 +59,6 @@ Here you can move through the model using the following commands.
 | A      | move left     |
 | S      | move downwards|
 | D      | move right    |
-| W      | move forwards |
 
 Changing the direction is achieved using the left mouse button and moving the mouse.
 
