@@ -62,6 +62,8 @@ Here you can move through the model using the following commands.
 
 Changing the direction is achieved using the left mouse button and moving the mouse.
 
+You can change the speed of movement using the mouse wheel.
+
 ### Projection
 
 The projection of the model can be changed using the *Projection menu* above the right corner of the viewport.
